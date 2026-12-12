@@ -112,7 +112,6 @@
       <ul>
         <li><strong>Camera (<code>CAMERA</code>)</strong>: Required by Android 9+ to grant USB Host access to external USB Video Class (UVC) cameras. LumaScope does not access your phone's built-in camera without your intent and does not upload any video frames.</li>
         <li><strong>USB Host</strong>: Used exclusively to enumerate and communicate with compatible external USB UVC cameras after explicit Android system permission is granted by you.</li>
-        <li><strong>Foreground Service (<code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code>) &amp; Notifications (<code>POST_NOTIFICATIONS</code>)</strong>: Used only while you actively record video from a connected USB camera to keep recording reliable and display an ongoing status notification.</li>
         <li><strong>Legacy Storage (<code>WRITE_EXTERNAL_STORAGE</code>, Android 9 and below only)</strong>: Used only on older Android versions to save captured photos and videos to your device media library.</li>
       </ul>
 
@@ -148,7 +147,6 @@
       <ul>
         <li><strong>摄像头权限（<code>CAMERA</code>）</strong>：Android 9 及以上系统要求应用持有该权限，才能向外部 USB 视频类（UVC）摄像头授予 USB 访问权限。</li>
         <li><strong>USB Host</strong>：仅用于在你通过 Android 系统弹窗明确授权后，识别并连接外部 USB UVC 摄像头。</li>
-        <li><strong>连接设备前台服务与通知（<code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code> / <code>POST_NOTIFICATIONS</code>）</strong>：仅在你主动录像期间运行，以保障外接 USB 摄像头持续稳定录制并显示进行中的状态通知。</li>
         <li><strong>旧版存储权限（<code>WRITE_EXTERNAL_STORAGE</code>，仅限 Android 9 及以下）</strong>：仅用于在旧版 Android 系统中将照片和视频保存至本机媒体库。</li>
       </ul>
 
